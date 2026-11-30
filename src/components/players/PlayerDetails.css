@@ -1,0 +1,50 @@
+/* Edit and delete buttons */
+.player-edit-links {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.player-edit-links a {
+  color: #73000a;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.player-edit-links a:hover {
+  opacity: 0.7;
+}
+
+/* Image preview on the edit form */
+.edit-img-prev {
+  max-width: 150px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+/* Delete confirm box */
+.delete-player {
+  text-align: center;
+  padding: 20px;
+}
+
+.delete-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.delete-buttons button {
+  background-color: #73000a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-buttons button:hover {
+  opacity: 0.85;
+}
