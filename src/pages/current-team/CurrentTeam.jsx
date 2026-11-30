@@ -19,6 +19,15 @@ const CurrentTeam = () => {
         setPlayers((players) => [...players, player]);
     };
 
+    const updatePlayerInList = (updatedPlayer) => {
+        setPlayers((players) =>
+            players.map((p) => (p._id === updatedPlayer._id ? updatedPlayer : p))
+        );
+    };
+    const removePlayerFromList = (id) => {
+        setPlayers((players) => players.filter((p) => p._id !== id));
+    };
+
     useEffect(() => {
         const loadPlayers = async () => {
             const response = await axios.get(`${API_BASE_URL}/api/players`);
@@ -57,6 +66,9 @@ const CurrentTeam = () => {
                 <div className="players-list">
                     {players.map((player) => (
                         <Player
+                            _id={player._id}
+                            update_player_in_list={updatePlayerInList}
+                            remove_player_from_list={removePlayerFromList}
                             key={player._id}
                             name={player.name}
                             number={player.number}
