@@ -1,4 +1,6 @@
 import { API_BASE_URL } from "../../config";
+import "./PlayerDetails.css";
+
 
 const PlayerDetails = (props) => {
   return (
