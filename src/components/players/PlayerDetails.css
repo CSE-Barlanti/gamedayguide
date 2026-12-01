@@ -1,21 +1,29 @@
 /* Edit and delete buttons */
 .player-edit-links {
+  position: absolute;
+  top: 14px;
+  right: 55px;
   display: flex;
-  justify-content: flex-end;
-  gap: 15px;
-  margin-bottom: 10px;
+  gap: 8px;
 }
 
 .player-edit-links a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
   color: #73000a;
-  font-size: 1.5rem;
+  font-size: 1.1rem;
   text-decoration: none;
+  transition: background 0.2s, color 0.2s;
 }
 
 .player-edit-links a:hover {
-  opacity: 0.7;
+  background: #73000a;
+  color: white;
 }
-
 /* Image preview on the edit form */
 .edit-img-prev {
   max-width: 150px;
