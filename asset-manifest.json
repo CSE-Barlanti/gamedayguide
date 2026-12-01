@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/gamedayguide/static/css/main.a5c07ee6.css",
-    "main.js": "/gamedayguide/static/js/main.0b1616b8.js",
+    "main.css": "/gamedayguide/static/css/main.9f037663.css",
+    "main.js": "/gamedayguide/static/js/main.bb66307c.js",
     "static/media/image3.png": "/gamedayguide/static/media/image3.0f4d4d97ce2dd422627e.png",
     "static/media/image4.png": "/gamedayguide/static/media/image4.bff0f60acc47b8538d05.png",
     "static/media/HeroImageWillyB.webp": "/gamedayguide/static/media/HeroImageWillyB.83a3b51d833db966aaff.webp",
@@ -26,11 +26,11 @@
     "static/media/sterlingsharpe.webp": "/gamedayguide/static/media/sterlingsharpe.ef1372ec1f75cffe34ca.webp",
     "static/media/stevespurrier.webp": "/gamedayguide/static/media/stevespurrier.fa79875d7d84c13331ef.webp",
     "index.html": "/gamedayguide/index.html",
-    "main.a5c07ee6.css.map": "/gamedayguide/static/css/main.a5c07ee6.css.map",
-    "main.0b1616b8.js.map": "/gamedayguide/static/js/main.0b1616b8.js.map"
+    "main.9f037663.css.map": "/gamedayguide/static/css/main.9f037663.css.map",
+    "main.bb66307c.js.map": "/gamedayguide/static/js/main.bb66307c.js.map"
   },
   "entrypoints": [
-    "static/css/main.a5c07ee6.css",
-    "static/js/main.0b1616b8.js"
+    "static/css/main.9f037663.css",
+    "static/js/main.bb66307c.js"
   ]
 }
