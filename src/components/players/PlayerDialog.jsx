@@ -1,21 +1,34 @@
+import { useState } from "react";
 import "./PlayerDialog.css";
-import { API_BASE_URL } from "../../config";
+import PlayerDetails from "./PlayerDetails";
+import EditPlayer from "./EditPlayer";
+import DeletePlayer from "./DeletePlayer";
 
 const PlayerDialog = (props) => {
+  const [showContent, setShowContent] = useState("details");
+
+  const showEdit = (event) => {
+    event.preventDefault();
+    setShowContent("edit");
+  };
+
+  const showDelete = (event) => {
+    event.preventDefault();
+    setShowContent("delete");
+  };
+
   return (
     <div className="player-dialog-overlay" onClick={props.close_dialog}>
       <div className="player-dialog" onClick={(e) => e.stopPropagation()}>
         <button className="player-dialog-close" onClick={props.close_dialog}>&times;</button>
-        <img src={`${API_BASE_URL}/images/${props.image}`} alt={props.name} />
-        <div className="player-dialog-info">
-          <p className="player-dialog-number">#{props.number}</p>
-          <h2>{props.name}</h2>
-          <p><strong>Position:</strong> {props.position}</p>
-          <p><strong>Year:</strong> {props.year}</p>
-          <p><strong>Height:</strong> {props.height}</p>
-          <p><strong>Weight:</strong> {props.weight} lbs</p>
-          <p><strong>Hometown:</strong> {props.hometown}</p>
-        </div>
+
+        {showContent === "details" ? (
+          <PlayerDetails {...props} showEdit={showEdit} showDelete={showDelete} />
+        ) : showContent === "edit" ? (
+          <EditPlayer {...props} />
+        ) : (
+          <DeletePlayer {...props} />
+        )}
       </div>
     </div>
   );
