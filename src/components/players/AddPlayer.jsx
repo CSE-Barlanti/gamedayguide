@@ -18,7 +18,7 @@ const AddPlayer = (props) => {
         if(response.status === 200) {
             setResult("Player added successfully!");
             props.add_player_to_list(await response.json());
-            e.target.reset();
+            props.close_dialog();
         }else {
             setResult("Error: " + (await response.text()));
         }
